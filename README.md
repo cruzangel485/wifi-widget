@@ -459,3 +459,11 @@ wifi-widget/
 ---
 
 Hecho para ver de un vistazo quién anda en la WiFi. Si algo no aparece como esperas, abre una *issue* con la salida de `python3 wifi_widget.py --once` y el modelo de tu router.
+
+---
+
+<div align="center">
+
+**Telonious** · [www.rph.cu](https://www.rph.cu)
+
+</div>
